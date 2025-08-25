@@ -1,3 +1,0 @@
-local WellController = {};
-
-return WellController;
